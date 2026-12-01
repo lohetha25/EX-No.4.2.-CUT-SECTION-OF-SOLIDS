@@ -42,6 +42,7 @@ To create the solid model from given drawing and section the solid model
 ![image](https://user-images.githubusercontent.com/113594316/199409656-c021c100-857a-4ae4-9752-9ae59465c9c2.png)
 
 ## OUTPUT:
+<img width="1517" height="1037" alt="Technical Goblet Blueprint – Lohetha Lohetha" src="https://github.com/user-attachments/assets/248bc00c-e3d8-4d14-8abb-225ae7974f69" />
 
 
 ## RESULT:
